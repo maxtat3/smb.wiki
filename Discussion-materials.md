@@ -33,10 +33,10 @@
 ###Actions - final UI variant
 [[img/actions_fragm.png]]
 
-###My cards - final UI variant
+###My cards - final UI variant (scan)
 [[img/my_card_2014-06-20-144250_1366x768.png]]
 
-### - final UI variant
+###My cards - final UI variant
 [[img/my_card_changes.png]]
 
 
