@@ -6,27 +6,26 @@
 ###Application algorythm
 [[img/activity_diagram-algorithm.png]]
 
-### Elementary use case diagramm
+###Elementary use case diagramm
 [[img/use-case-diagram.png]]
 
-###
+###First discussions of UI
 [[img/variant_1_originalNUOSdraught_p1.png]]
 
-
+###First discussions of UI (contine)
 [[img/variant_1_originalNUOSdraught_p2.png]]
-dfsdf
 
+UI variant 1
 [[img/variant_1_p1.png]]
-dfsdf
 
+UI variant 1 (coutinue)
 [[img/variant_1_p2.png]]
-dfsdf
 
+UI variant 2
 [[img/variant_2_p1.png]]
-dfsdf
 
+UI variant 2 (coutinue)
 [[img/variant_2_p2.png]]
-dfsdf
 
 
 
@@ -37,8 +36,10 @@ dfsdf
 [[img/my_card_2014-06-20-144250_1366x768.png]]
 dfsdf
 
+[[img/actions_fragm.png]]
+dfsdf
+
 [[img/my_card_changes.png]]
 dfsdf
 
-[[img/actions_fragm.png]]
-dfsdf
+
